@@ -1,0 +1,1 @@
+{"$schema":"https://opencode.ai/config.json","provider":{"9router":{"models":{"GANTI_DENGAN_ID_MODEL_DARI_DASHBOARD_9ROUTER":{"name":"GANTI_DENGAN_ID_MODEL_DARI_DASHBOARD_9ROUTER"}},"name":"9Router (Railway)","npm":"@ai-sdk/openai-compatible","options":{"apiKey":"ISI_API_KEY_DARI_DASHBOARD_9ROUTER","baseURL":"http://9router.railway.internal:20128/v1"}}}}
